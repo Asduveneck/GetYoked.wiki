@@ -22,6 +22,8 @@ To that end, we will need to:
   * Form of what you want to do today
   * Show of generated workout
 4. User Profile: stats/accomplishments
+5. Achievements: Users hit achievements for completing a certain milestone (# of workouts, workout intensity, etc.)
+6. Share achievements with friends
 
 ### Bonus Features
 
